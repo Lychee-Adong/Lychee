@@ -11,9 +11,6 @@
 1. 在停止任務後切換解析度再開始任務，可能會因為快取遺留問題導致辨識失敗。快取依賴 Agent 服務，Agent 只有在啟動 MaaWoA 時才會進行初始化。
 2. 切換後台模式解析度後，應先關閉 MaaWoA 及後台處理程序，然後重新啟動。
 
-
-- 本軟體的使用需遵守 [GNU Affero General Public License v3.0 (AGPL-3.0)](https://github.com/huzesama/MaaWoA/blob/main/LICENSE)
-
 ## 🛫 聯絡我們
 
-Telegram[@Lychee_Dong](https://t.me/Lychee_Dong)
+1. Telegram[@Lychee_Dong](https://t.me/Lychee_Dong)
